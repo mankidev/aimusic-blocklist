@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-16",
- "count": 14539,
+ "updated": "2026-12-17",
+ "count": 14735,
  "artists": [
   {
    "name": "Deep Nocter",
@@ -291,6 +291,21 @@
    "releases": 25,
    "firstRelease": 2025,
    "listed": "2026-11-29"
+  },
+  {
+   "name": "RATiiO",
+   "channelId": "UC-4DlqnaITKT9Cbjb5sBOsA",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 150,
+   "releases": 45,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "kappo music",
@@ -2536,6 +2551,20 @@
    "listed": "2026-12-09"
   },
   {
+   "name": "Connie Tyler",
+   "channelId": "UC-gal3toSBFjJt-HEK4762A",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 303,
+   "releases": 21,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Sufi Rehan",
    "channelId": "UC-h33_I2VVqyo4tFrfIKM7w",
    "score": 8,
@@ -2996,6 +3025,21 @@
    "listed": "2026-11-27"
   },
   {
+   "name": "Krishna Dev",
+   "channelId": "UC-rlFp4dmHdLHfi8WboyxVA",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 461,
+   "releases": 37,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Independentmusicart",
    "channelId": "UC-rzbPwKkKX7cUvR9Ro4vog",
    "score": 9,
@@ -3023,6 +3067,22 @@
    "releases": 34,
    "firstRelease": 2025,
    "listed": "2026-11-20"
+  },
+  {
+   "name": "Львівський Батяр",
+   "channelId": "UC-sLOmz9jKon9YRSAKZ_hKQ",
+   "score": 11,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 854,
+   "releases": 46,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Pozytywne Myśli Music",
@@ -4227,6 +4287,20 @@
    "listed": "2026-12-05"
   },
   {
+   "name": "Olcay AYDIN",
+   "channelId": "UC0GLdClYJQXOO1DYTGz6cdg",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 1060,
+   "releases": 5,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "NO i",
    "channelId": "UC0GOc6Lojv7oJrPKrp-ElyA",
    "score": 9,
@@ -5192,6 +5266,21 @@
    "releases": 101,
    "firstRelease": 2025,
    "listed": "2026-12-14"
+  },
+  {
+   "name": "Qpioert alshsg",
+   "channelId": "UC0_PrVpja89Trg_mC4VSbhA",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 5,
+   "releases": 22,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Zenaya",
@@ -6623,6 +6712,22 @@
    "listed": "2026-11-21"
   },
   {
+   "name": "A Luz de Deus nas Nossas Vidas",
+   "channelId": "UC10kXCSALsrxonqx19a-bnA",
+   "score": 11,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 6930,
+   "releases": 37,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Çapkın Müzik",
    "channelId": "UC11UV0O3YkfWMXGAbJSQPIA",
    "score": 9,
@@ -7131,6 +7236,21 @@
    "releases": 31,
    "firstRelease": 2025,
    "listed": "2026-12-05"
+  },
+  {
+   "name": "Lukão Mec",
+   "channelId": "UC1BO-K7-3b9CQ6weruFoIoQ",
+   "score": 8,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "no_description"
+   ],
+   "subscribers": 291000,
+   "releases": 100,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "BoominBeats",
@@ -7978,6 +8098,21 @@
    "releases": 6,
    "firstRelease": 2026,
    "listed": "2026-12-06"
+  },
+  {
+   "name": "Persia Ai",
+   "channelId": "UC1Rokp7NBUoOvHSiuxI2MjQ",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 1650,
+   "releases": 46,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "SOFV",
@@ -11113,6 +11248,20 @@
    "listed": "2026-12-05"
   },
   {
+   "name": "Wed Taly",
+   "channelId": "UC2RM-7sGd2kfZE2JmqK1_pg",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 334,
+   "releases": 10,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "CoverAgeAi",
    "channelId": "UC2S4oxI66DnPq1npxY2p13w",
    "score": 12,
@@ -12705,6 +12854,22 @@
    "listed": "2026-11-26"
   },
   {
+   "name": "Eo Misterio",
+   "channelId": "UC2rkNbbWQQC5V79qCBU4O-A",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 1070,
+   "releases": 98,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "HappyTones Music",
    "channelId": "UC2rxz2g3pBjpUNchqPgKmxA",
    "score": 9,
@@ -13940,6 +14105,20 @@
    "listed": "2026-11-17"
   },
   {
+   "name": "DeepGreySky",
+   "channelId": "UC3GoOaqSlpBy1YKceYtpRDA",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 1290,
+   "releases": 20,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "DaBaby Chr!s Flow",
    "channelId": "UC3GohFCMimATkFe2p2ahnAw",
    "score": 7,
@@ -14669,6 +14848,22 @@
    "listed": "2026-11-20"
   },
   {
+   "name": "LIPEXX",
+   "channelId": "UC3SO8p4AVKi5EYp3GD2kzRA",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 1370,
+   "releases": 100,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Tune Alone",
    "channelId": "UC3SUSrvhBsdho2hrbWXF_SA",
    "score": 11,
@@ -14851,6 +15046,22 @@
    "releases": 32,
    "firstRelease": 2026,
    "listed": "2026-11-23"
+  },
+  {
+   "name": "OrbitOST",
+   "channelId": "UC3XYvVnmg41x3kH9ParvIKQ",
+   "score": 11,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "ai_neighborhood"
+   ],
+   "subscribers": 5910,
+   "releases": 98,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Yankımuzik",
@@ -15647,6 +15858,21 @@
    "releases": 52,
    "firstRelease": 2026,
    "listed": "2026-12-07"
+  },
+  {
+   "name": "Artist Musician",
+   "channelId": "UC3nPbOiof4_ZOnN4UydIHRQ",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 3950,
+   "releases": 26,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Макс Маслов",
@@ -17074,6 +17300,21 @@
    "listed": "2026-12-04"
   },
   {
+   "name": "Khwam sukh",
+   "channelId": "UC4E8w8lJBIMZY0cJPxjwOQA",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 51,
+   "releases": 23,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Vishal Bhilotia",
    "channelId": "UC4FDjIebdRgUclFFOeGUuMg",
    "score": 7,
@@ -17552,6 +17793,23 @@
    "releases": 57,
    "firstRelease": 2025,
    "listed": "2026-11-18"
+  },
+  {
+   "name": "DJ ARTIMUNDO",
+   "channelId": "UC4NpDxRP-IT26hpapCi2E9w",
+   "score": 12,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 3750,
+   "releases": 101,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Rootsman Rebel",
@@ -18372,6 +18630,20 @@
    "listed": "2026-12-04"
   },
   {
+   "name": "Beste Tekin",
+   "channelId": "UC4a7IjWaOuOZ4roxuB1QyaA",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 110,
+   "releases": 6,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Geoff French",
    "channelId": "UC4aK8Q4K-INjt1gVyl40t_g",
    "score": 10,
@@ -18652,6 +18924,22 @@
    "releases": 9,
    "firstRelease": 2025,
    "listed": "2026-11-29"
+  },
+  {
+   "name": "HankusHangozianul",
+   "channelId": "UC4g23Vh2SXZh_gEBIe49T9Q",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 33,
+   "releases": 102,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Steven Goss",
@@ -19254,6 +19542,22 @@
    "releases": 38,
    "firstRelease": 2025,
    "listed": "2026-12-07"
+  },
+  {
+   "name": "Mohan Sharma",
+   "channelId": "UC4uWupHMfyHtO5kzLyye7vg",
+   "score": 11,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 23,
+   "releases": 31,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "FLOO",
@@ -20300,6 +20604,20 @@
    "releases": 42,
    "firstRelease": 2026,
    "listed": "2026-12-06"
+  },
+  {
+   "name": "coldwntr",
+   "channelId": "UC5E7NxAU_Ew_B5CCdqU6aYw",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 7170,
+   "releases": 28,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Forjado a Frio",
@@ -21863,6 +22181,22 @@
    "listed": "2026-11-14"
   },
   {
+   "name": "Ayeefluence",
+   "channelId": "UC5dUMvD2Iux71CY4ZbdBAGQ",
+   "score": 11,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "ai_neighborhood"
+   ],
+   "subscribers": 5570,
+   "releases": 127,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "D33P Music",
    "channelId": "UC5dXpsLwP4WeTuVRgPJhHvQ",
    "score": 9,
@@ -22210,6 +22544,21 @@
    "listed": "2026-11-24"
   },
   {
+   "name": "Harinkar Nagar",
+   "channelId": "UC5hprP0SkqF1k8loA2-ky8g",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 118,
+   "releases": 65,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "MAROMBA X",
    "channelId": "UC5hpuydlwSiFiguU_WhRkbQ",
    "score": 10,
@@ -22522,6 +22871,20 @@
    "listed": "2026-11-18"
   },
   {
+   "name": "Barbara Knight",
+   "channelId": "UC5oAQLrfQtvEcOiBBD4J94Q",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 229,
+   "releases": 10,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Mitläufer B",
    "channelId": "UC5oPfs6cxlDBVJcDoRvqGKg",
    "score": 7,
@@ -22551,6 +22914,20 @@
    "releases": 54,
    "firstRelease": 2026,
    "listed": "2026-12-05"
+  },
+  {
+   "name": "Entel Müzik",
+   "channelId": "UC5owEy64NCFDGs1nk2JZD5g",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "no_description"
+   ],
+   "subscribers": 22200,
+   "releases": 36,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "肖雨蒙",
@@ -23354,6 +23731,20 @@
    "releases": 41,
    "firstRelease": 2025,
    "listed": "2026-12-12"
+  },
+  {
+   "name": "Adam Langley",
+   "channelId": "UC64Qo1ndeeCI4_MhJFBr6ew",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 140,
+   "releases": 5,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Niirex",
@@ -25702,6 +26093,21 @@
    "listed": "2026-11-14"
   },
   {
+   "name": "Farsi Band",
+   "channelId": "UC6nFiJmBR2CwjQumVYaOnvA",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 2580,
+   "releases": 46,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "NEIROLINA",
    "channelId": "UC6o04o_j4IYbkV-GDAF7Qkw",
    "score": 9,
@@ -25888,6 +26294,21 @@
    "releases": 100,
    "firstRelease": 2025,
    "listed": "2026-12-10"
+  },
+  {
+   "name": "GhostChords Music",
+   "channelId": "UC6qBa8RBOjnfyMRElVCP89Q",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 39400,
+   "releases": 50,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "stayalone",
@@ -30202,6 +30623,21 @@
    "listed": "2026-11-19"
   },
   {
+   "name": "TANHA DIL",
+   "channelId": "UC87DveRDW2f7FX9R-osgQtA",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 2970,
+   "releases": 33,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "El KIBI",
    "channelId": "UC87FnrhzrAxN0pm5CkWy18g",
    "score": 9,
@@ -30447,6 +30883,21 @@
    "listed": "2026-11-20"
   },
   {
+   "name": "Mc Tony Bruxo",
+   "channelId": "UC8AhjRLuuEWzEulizdjHdvA",
+   "score": 8,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "no_description"
+   ],
+   "subscribers": 106000,
+   "releases": 100,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "MinisterNeecy",
    "channelId": "UC8Aj6Nx8B4otC_uWwEz9iSg",
    "score": 9,
@@ -30668,6 +31119,21 @@
    "listed": "2026-12-10"
   },
   {
+   "name": "eoo kendy",
+   "channelId": "UC8FXWVGoDgoIZRED9vc1nhQ",
+   "score": 8,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "no_description"
+   ],
+   "subscribers": 143000,
+   "releases": 101,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Mart Music Ministries",
    "channelId": "UC8Fm55WhqJHnuvc95YnL2Yw",
    "score": 10,
@@ -30730,6 +31196,20 @@
    "releases": 30,
    "firstRelease": 2026,
    "listed": "2026-11-27"
+  },
+  {
+   "name": "Зупинка Серце",
+   "channelId": "UC8HvcCm4BAbfjZJBwLxj-4g",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 1410,
+   "releases": 5,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Sabrinah Love",
@@ -31708,6 +32188,23 @@
    "releases": 55,
    "firstRelease": 2026,
    "listed": "2026-11-29"
+  },
+  {
+   "name": "simsek music",
+   "channelId": "UC8_VFlfeb93ieQ1DgNp-HVw",
+   "score": 12,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 2820,
+   "releases": 101,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "LUNA BLUM",
@@ -33623,6 +34120,21 @@
    "releases": 16,
    "firstRelease": 2026,
    "listed": "2026-11-15"
+  },
+  {
+   "name": "Anonya Das",
+   "channelId": "UC96aJ7MbR60Wupjd5LgnvKA",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 478,
+   "releases": 30,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Nia Legend",
@@ -36334,6 +36846,21 @@
    "releases": 33,
    "firstRelease": 2025,
    "listed": "2026-11-19"
+  },
+  {
+   "name": "Lopeez Lamahora",
+   "channelId": "UC9r2UhjO8NbgWHvsyeV6daQ",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 878,
+   "releases": 40,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Elara de Deus",
@@ -39486,6 +40013,20 @@
    "listed": "2026-12-10"
   },
   {
+   "name": "Persian Pop Ai & Tarjiband",
+   "channelId": "UCAltNX4b2vHDAY25tqX1fCw",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 25800,
+   "releases": 31,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Kral Serhan Sound",
    "channelId": "UCAluhJFuCaCsovpc4_QHJHw",
    "score": 10,
@@ -40521,6 +41062,21 @@
    "releases": 100,
    "firstRelease": 2025,
    "listed": "2026-11-16"
+  },
+  {
+   "name": "DJ Tonzera",
+   "channelId": "UCB2vHRQQTEAN_zqTxm8N6BQ",
+   "score": 7,
+   "signals": [
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 2600,
+   "releases": 101,
+   "firstRelease": 2022,
+   "listed": "2026-12-17"
   },
   {
    "name": "Kullin",
@@ -41901,6 +42457,22 @@
    "releases": 51,
    "firstRelease": 2026,
    "listed": "2026-11-18"
+  },
+  {
+   "name": "Minbar Al-Huda منبر الهدى",
+   "channelId": "UCBSim8o_vArIEo9p0H3TVNA",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 2600,
+   "releases": 147,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "MOJAMELODYKA",
@@ -46195,6 +46767,21 @@
    "listed": "2026-11-20"
   },
   {
+   "name": "林鹿儿",
+   "channelId": "UCCfht3M4oy433P4bNMm196w",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 2960,
+   "releases": 22,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "good day flow",
    "channelId": "UCCfznBM9Q6UGVGQ-ZKpef6g",
    "score": 9,
@@ -46931,6 +47518,21 @@
    "releases": 23,
    "firstRelease": 2026,
    "listed": "2026-11-18"
+  },
+  {
+   "name": "Uri",
+   "channelId": "UCCvHZix-YHe08MeTzrURf7g",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "ai_neighborhood"
+   ],
+   "subscribers": 31400,
+   "releases": 101,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Назад в Майбутнє UA",
@@ -49854,6 +50456,23 @@
    "listed": "2026-12-10"
   },
   {
+   "name": "Saad Ali",
+   "channelId": "UCDkETaPNNjRW2W1wEKnmCVQ",
+   "score": 12,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 488,
+   "releases": 63,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Зоя Ивановна",
    "channelId": "UCDkIP5ng343d7sJ_iRAx59Q",
    "score": 9,
@@ -50168,6 +50787,20 @@
    "listed": "2026-11-26"
   },
   {
+   "name": "nicosbands",
+   "channelId": "UCDo819XsbCxDo2opWEU5DrQ",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 4580,
+   "releases": 20,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Stefano Pastore",
    "channelId": "UCDohzx5Scy2L5ExMGivlxTw",
    "score": 7,
@@ -50467,6 +51100,20 @@
    "listed": "2026-11-15"
   },
   {
+   "name": "Kaju ji",
+   "channelId": "UCDuGHJ2Dlha7Jy4Tdi8dPKg",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 1380,
+   "releases": 10,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Ольга Кіріндась",
    "channelId": "UCDuK6TTloO-SCKqczLNBdcQ",
    "score": 7,
@@ -50709,6 +51356,21 @@
    "releases": 40,
    "firstRelease": 2025,
    "listed": "2026-12-04"
+  },
+  {
+   "name": "Music Flicks",
+   "channelId": "UCDybQ-oWxBFQIgV-iFt6wsw",
+   "score": 8,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "no_description"
+   ],
+   "subscribers": 31300,
+   "releases": 100,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "MAGNIVERSO",
@@ -53629,6 +54291,21 @@
    "listed": "2026-11-17"
   },
   {
+   "name": "Japonezzyn",
+   "channelId": "UCEu25-ZxACYddZhy9HoG-0g",
+   "score": 7,
+   "signals": [
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 1430,
+   "releases": 75,
+   "firstRelease": 2024,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Liz",
    "channelId": "UCEuFvaB5p54C7znky4ICv2w",
    "score": 7,
@@ -54112,6 +54789,21 @@
    "listed": "2026-11-15"
   },
   {
+   "name": "deepturkey",
+   "channelId": "UCF1Bk0UiSkw2kn585WIMaEA",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 64,
+   "releases": 21,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "DJ哇哇",
    "channelId": "UCF1FmUeLl8aNW-JEnN0nRhg",
    "score": 11,
@@ -54550,6 +55242,20 @@
    "releases": 100,
    "firstRelease": 2025,
    "listed": "2026-12-11"
+  },
+  {
+   "name": "Audixo MA",
+   "channelId": "UCF95AMa1uceZi8QGjqackGA",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 6430,
+   "releases": 35,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Profe Wally",
@@ -55733,6 +56439,21 @@
    "listed": "2026-12-04"
   },
   {
+   "name": "Mc Fantaxma",
+   "channelId": "UCFVZZr5CULHkc9e90qjTIig",
+   "score": 8,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "no_description"
+   ],
+   "subscribers": 38900,
+   "releases": 100,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Garik Garik",
    "channelId": "UCFVr5w5JAFbDSOXWG83UY5A",
    "score": 7,
@@ -55894,6 +56615,23 @@
    "releases": 22,
    "firstRelease": 2025,
    "listed": "2026-12-09"
+  },
+  {
+   "name": "ShlapukProdakshen",
+   "channelId": "UCFYBT2xSF_BWYQIolBKf8rg",
+   "score": 12,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 477,
+   "releases": 50,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "SuskunBeatz",
@@ -56623,6 +57361,21 @@
    "listed": "2026-11-15"
   },
   {
+   "name": "Lyrivana",
+   "channelId": "UCFkWkJkBIJer167OixA9cuw",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 16100,
+   "releases": 27,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Minister Mike",
    "channelId": "UCFkcIY-TFkLdSN0sbZX1JJg",
    "score": 7,
@@ -57079,6 +57832,22 @@
    "releases": 80,
    "firstRelease": 2026,
    "listed": "2026-12-07"
+  },
+  {
+   "name": "KAY G MUSIC",
+   "channelId": "UCFpo7TG0IkvbJvO8aTk63bQ",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 12700,
+   "releases": 67,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Ej Jurist",
@@ -57843,6 +58612,21 @@
    "listed": "2026-11-27"
   },
   {
+   "name": "Tiny Fvnky",
+   "channelId": "UCG37CEiF1wGVeIf-TXPQ9Pw",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 351,
+   "releases": 37,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Ørbit",
    "channelId": "UCG3B72ZrypYMV237MLujQgg",
    "score": 10,
@@ -58026,6 +58810,21 @@
    "releases": 20,
    "firstRelease": 2026,
    "listed": "2026-12-15"
+  },
+  {
+   "name": "pancadao laser som",
+   "channelId": "UCG6mizXdAiQ3w-gu575j2yw",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 10300,
+   "releases": 66,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "LadyAn",
@@ -59030,6 +59829,20 @@
    "listed": "2026-11-16"
   },
   {
+   "name": "Pancadão New Som Oficial",
+   "channelId": "UCGS1xo80w6u6_al-wHF5YWg",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "no_description"
+   ],
+   "subscribers": 33100,
+   "releases": 47,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "SedCover",
    "channelId": "UCGSHWMg-pMrdfxDiNsegUUQ",
    "score": 7,
@@ -59164,6 +59977,20 @@
    "releases": 16,
    "firstRelease": 2026,
    "listed": "2026-11-21"
+  },
+  {
+   "name": "Aevlyr",
+   "channelId": "UCGV_e0slaUoM2l7_08LFH4Q",
+   "score": 8,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans"
+   ],
+   "subscribers": 1890,
+   "releases": 59,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Texas Hollow Records",
@@ -61561,6 +62388,21 @@
    "listed": "2026-11-14"
   },
   {
+   "name": "Preeti Vishwakarma",
+   "channelId": "UCH9ZGwXLQJ612MyuL1rfxLg",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 5450,
+   "releases": 27,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Choir of Afrika",
    "channelId": "UCHA1TZPNC7oZtojnGb6FpbQ",
    "score": 10,
@@ -62252,6 +63094,20 @@
    "releases": 105,
    "firstRelease": 2025,
    "listed": "2026-12-03"
+  },
+  {
+   "name": "Sufi moseqi",
+   "channelId": "UCHJTtvoZ31EnIinWDDXYwJQ",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 16400,
+   "releases": 27,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "malcolm lee",
@@ -64294,6 +65150,21 @@
    "listed": "2026-11-27"
   },
   {
+   "name": "Ichihana",
+   "channelId": "UCHoRD7YpYpQn50_Cb5Kde3w",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 383,
+   "releases": 41,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "吴新",
    "channelId": "UCHp6HvzH5wjfZJ77Fy5REUQ",
    "score": 11,
@@ -65476,6 +66347,21 @@
    "listed": "2026-12-05"
   },
   {
+   "name": "PANCADÃO SUPER JAMAICA",
+   "channelId": "UCI6WtMnO7ZViik1iOs9IfwQ",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 2830,
+   "releases": 58,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "DIYAR",
    "channelId": "UCI6iSJO2CfysSIWT5jJggbA",
    "score": 12,
@@ -66183,6 +67069,21 @@
    "releases": 55,
    "firstRelease": 2025,
    "listed": "2026-11-17"
+  },
+  {
+   "name": "Samyar",
+   "channelId": "UCILofe8cj6zwNzJM12ZnpVQ",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 6870,
+   "releases": 42,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Вільний Вітер",
@@ -68118,6 +69019,23 @@
    "listed": "2026-11-16"
   },
   {
+   "name": "Aakash Patel",
+   "channelId": "UCIwEx2kiSV2ixGYUJkdDwVA",
+   "score": 12,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 1590,
+   "releases": 100,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Mpilo West",
    "channelId": "UCIwIBipfBW_KHqiI4Cjcp6g",
    "score": 7,
@@ -69168,6 +70086,21 @@
    "listed": "2026-11-30"
   },
   {
+   "name": "DJ Dr 063",
+   "channelId": "UCJFToiGmRYHii6-3xdweEJQ",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 1490,
+   "releases": 25,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "苏念Sunian",
    "channelId": "UCJG2yOjLdPyF82byWA6Bx0g",
    "score": 11,
@@ -70183,6 +71116,22 @@
    "releases": 5,
    "firstRelease": 2026,
    "listed": "2026-11-29"
+  },
+  {
+   "name": "ARSH SHEFY",
+   "channelId": "UCJaKF06tvKFYH5bkO6NsR3A",
+   "score": 11,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 104,
+   "releases": 27,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Youngest Dj AK",
@@ -74330,6 +75279,22 @@
    "listed": "2026-11-17"
   },
   {
+   "name": "Alya Kirana",
+   "channelId": "UCKmLxKZQhkS0wvIjggYTcnA",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 1700,
+   "releases": 61,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Deep Vocallo",
    "channelId": "UCKmeTTW6noPJKAgz4ijBspw",
    "score": 11,
@@ -75281,6 +76246,21 @@
    "releases": 28,
    "firstRelease": 2026,
    "listed": "2026-11-19"
+  },
+  {
+   "name": "Dita Cantika",
+   "channelId": "UCL70C1LHvc1tD8ZjZEMM27A",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 2020,
+   "releases": 41,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Mc Jordie",
@@ -78089,6 +79069,21 @@
    "listed": "2026-12-03"
   },
   {
+   "name": "Subquake Collective",
+   "channelId": "UCM3CAVxGH8zBcrV-7C36P9Q",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 649,
+   "releases": 78,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "VisioVibe",
    "channelId": "UCM3GIrsYb4LvsMgZQOGMXSw",
    "score": 10,
@@ -78604,6 +79599,22 @@
    "releases": 7,
    "firstRelease": 2025,
    "listed": "2026-11-27"
+  },
+  {
+   "name": "Pejalan Sunyi",
+   "channelId": "UCMG8UThp_bQEX_hXArWc8Xw",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 32900,
+   "releases": 101,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Noah Elfson",
@@ -79562,6 +80573,21 @@
    "listed": "2026-12-05"
   },
   {
+   "name": "DJ Yuhn",
+   "channelId": "UCMZ7iHDRqeEcXaGgbuWEDug",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 5,
+   "releases": 25,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Priya Abnish",
    "channelId": "UCMZDmogLLddghmeydJ2ZLxQ",
    "score": 9,
@@ -79744,6 +80770,20 @@
    "releases": 100,
    "firstRelease": 2026,
    "listed": "2026-11-18"
+  },
+  {
+   "name": "Grupo MTXS",
+   "channelId": "UCMbazzGWTbzrFE7s6BcGtfQ",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 751,
+   "releases": 23,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "RICARDO CERVEIRA",
@@ -80036,6 +81076,21 @@
    "releases": 23,
    "firstRelease": 2025,
    "listed": "2026-11-20"
+  },
+  {
+   "name": "П’яний Маестро",
+   "channelId": "UCMerxR3LXFsOSjUEhZIYUlw",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 463,
+   "releases": 20,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Tibigo",
@@ -83064,6 +84119,21 @@
    "listed": "2026-12-16"
   },
   {
+   "name": "Radio Javidnam",
+   "channelId": "UCNXEbmAPtv6DqwPVyqwHCrw",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans"
+   ],
+   "subscribers": 13000,
+   "releases": 57,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "ASTRO VENUS",
    "channelId": "UCNXnNPZa-gIbBJQe9H0JFMA",
    "score": 7,
@@ -84169,6 +85239,21 @@
    "listed": "2026-12-07"
   },
   {
+   "name": "Musiczterr",
+   "channelId": "UCNpokdRDkS6fSr5pkmQ9XKw",
+   "score": 8,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "no_description"
+   ],
+   "subscribers": 112000,
+   "releases": 100,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "PlayBox Two Six",
    "channelId": "UCNppSuhwxnhPwi_Fv7qlvBw",
    "score": 11,
@@ -85142,6 +86227,20 @@
    "releases": 37,
    "firstRelease": 2026,
    "listed": "2026-12-10"
+  },
+  {
+   "name": "Şermin Hejan",
+   "channelId": "UCO5BJ9jb2u_J7TS7dPiVG2Q",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 222,
+   "releases": 28,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Turkish Cover LAB",
@@ -87661,6 +88760,22 @@
    "listed": "2026-11-16"
   },
   {
+   "name": "Mawar.RR2",
+   "channelId": "UCOivg_gLLqq7KcE7z1uiyPQ",
+   "score": 11,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 114,
+   "releases": 46,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "HAZED",
    "channelId": "UCOjD-OdW-ky6Fyf2uQgMGVA",
    "score": 9,
@@ -89179,6 +90294,21 @@
    "listed": "2026-11-24"
   },
   {
+   "name": "Asfar Ali Music",
+   "channelId": "UCPAJzyij-YsxQykAr-8_UVA",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans"
+   ],
+   "subscribers": 5730,
+   "releases": 109,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Memiixyz",
    "channelId": "UCPAV_Xw0gb_roTIuvcamATA",
    "score": 8,
@@ -89970,6 +91100,22 @@
    "releases": 101,
    "firstRelease": 2025,
    "listed": "2026-11-30"
+  },
+  {
+   "name": "Karishma Gill",
+   "channelId": "UCPOBCRKw4r0PETDquJi2r_g",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 262,
+   "releases": 100,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Sito6dos",
@@ -93867,6 +95013,22 @@
    "listed": "2026-11-26"
   },
   {
+   "name": "Mr Raag",
+   "channelId": "UCQOpEiEWa464IX7HG95lWRA",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 128,
+   "releases": 92,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Whiteplug",
    "channelId": "UCQPA3qaRJcV1mKbj_Gmtt3Q",
    "score": 12,
@@ -94306,6 +95468,22 @@
    "releases": 42,
    "firstRelease": 2026,
    "listed": "2026-11-30"
+  },
+  {
+   "name": "Mc Patinhas",
+   "channelId": "UCQYMJ5yCeRzbJNYqKvbQPYg",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 4650,
+   "releases": 68,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Anatolian Music",
@@ -96599,6 +97777,21 @@
    "listed": "2026-11-20"
   },
   {
+   "name": "Співанки UA",
+   "channelId": "UCRDDdzFzJymsBsDI3H8QBkw",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 1390,
+   "releases": 23,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Jason Mclelland",
    "channelId": "UCRDJWnR235SlGTc1qvAjQoQ",
    "score": 11,
@@ -96923,6 +98116,22 @@
    "listed": "2026-11-23"
   },
   {
+   "name": "Mewlyra Id",
+   "channelId": "UCRJ8JdZnDsEYWDQARJ_KGaw",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 4850,
+   "releases": 71,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Grup Anzila",
    "channelId": "UCRJlFm5iFNNTKuhR0BLBeeg",
    "score": 11,
@@ -96951,6 +98160,20 @@
    "releases": 15,
    "firstRelease": 2025,
    "listed": "2026-12-10"
+  },
+  {
+   "name": "Nueva Elegancia",
+   "channelId": "UCRLDg-zVQNh-h6pTHmzlRrQ",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 2430,
+   "releases": 20,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Anny Love Music",
@@ -97588,6 +98811,21 @@
    "listed": "2026-11-29"
   },
   {
+   "name": "DUM DUM MUSIC",
+   "channelId": "UCRWg2yS6a55YL5V90xFXEUQ",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 98,
+   "releases": 23,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Secret Frequency",
    "channelId": "UCRWq5q3f-r-z4wR4bZlIxlQ",
    "score": 10,
@@ -98162,6 +99400,20 @@
    "releases": 100,
    "firstRelease": 2026,
    "listed": "2026-11-19"
+  },
+  {
+   "name": "REBECCA ZORATA",
+   "channelId": "UCRgk4zDavWaMrL9b8dTyoaw",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 3100,
+   "releases": 30,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Mireille8920",
@@ -99919,6 +101171,21 @@
    "listed": "2026-11-27"
   },
   {
+   "name": "Sixroons",
+   "channelId": "UCS8_zmsnPGHqN7GCcgHbJAw",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 977,
+   "releases": 19,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Deep House Music Society",
    "channelId": "UCS8mEwZFksUflEFf1LIYriA",
    "score": 12,
@@ -100102,6 +101369,23 @@
    "releases": 8,
    "firstRelease": 2026,
    "listed": "2026-12-07"
+  },
+  {
+   "name": "Олена Прадійчук",
+   "channelId": "UCSBUh77q5Qlw4sgvCXceHBw",
+   "score": 12,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 738,
+   "releases": 48,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "MIROXX",
@@ -100960,6 +102244,20 @@
    "releases": 30,
    "firstRelease": 2026,
    "listed": "2026-11-27"
+  },
+  {
+   "name": "DJ DVIZH",
+   "channelId": "UCSTfe5ZDamuPjlmU1slaQGw",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 559,
+   "releases": 16,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "echøke",
@@ -101877,6 +103175,21 @@
    "listed": "2026-11-30"
   },
   {
+   "name": "Me Audio Bhakti",
+   "channelId": "UCSi29l8H2Pg7eEmeYj40SuA",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans"
+   ],
+   "subscribers": 625,
+   "releases": 100,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "dj mtn",
    "channelId": "UCSi4kVGLtmBjG80nBT9tfZQ",
    "score": 12,
@@ -102061,6 +103374,21 @@
    "listed": "2026-11-21"
   },
   {
+   "name": "Rita Septia",
+   "channelId": "UCSlVM88smqMxyf135NRqycQ",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 2100,
+   "releases": 34,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Bosbul Beats",
    "channelId": "UCSmF0X5Eirn4EMv0Maz8RNA",
    "score": 10,
@@ -102229,6 +103557,20 @@
    "releases": 74,
    "firstRelease": 2026,
    "listed": "2026-12-04"
+  },
+  {
+   "name": "lainn",
+   "channelId": "UCSq2JB4wtESRXBaYEuzelBw",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "no_description"
+   ],
+   "subscribers": 623,
+   "releases": 18,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "FUJI RIDDIM",
@@ -103900,6 +105242,23 @@
    "listed": "2026-12-15"
   },
   {
+   "name": "Anita Jaan",
+   "channelId": "UCTIwQ79plO_EFYeXwwiv-fA",
+   "score": 12,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 368,
+   "releases": 56,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Furkan Asik",
    "channelId": "UCTIzUQW1mmxO1kMYC_Qgb-w",
    "score": 8,
@@ -104048,6 +105407,22 @@
    "releases": 34,
    "firstRelease": 2026,
    "listed": "2026-11-17"
+  },
+  {
+   "name": "Bo Grizzly",
+   "channelId": "UCTLjUldxYTpJLBZwTmnWEWA",
+   "score": 11,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "ai_neighborhood"
+   ],
+   "subscribers": 214,
+   "releases": 104,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Gomics Beats",
@@ -106923,6 +108298,20 @@
    "listed": "2026-11-24"
   },
   {
+   "name": "arief mgl",
+   "channelId": "UCUDnGKn9DSc3Dg9ofwjWySw",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 566,
+   "releases": 28,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Chill Chill Beats",
    "channelId": "UCUE9TolelWa9HceWna3BWOQ",
    "score": 7,
@@ -107583,6 +108972,22 @@
    "listed": "2026-11-23"
   },
   {
+   "name": "Mc Xande RD",
+   "channelId": "UCUOSWLU9qtAV7pINEciNeBA",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 3900,
+   "releases": 100,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Bandsalat",
    "channelId": "UCUOZy97wuvbFJ63T6TANkTA",
    "score": 9,
@@ -107935,6 +109340,22 @@
    "releases": 25,
    "firstRelease": 2026,
    "listed": "2026-12-07"
+  },
+  {
+   "name": "Jhoti Sarma",
+   "channelId": "UCUX3BN7-3lIDFGBZ246o__w",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 101,
+   "releases": 100,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "SaintArxs",
@@ -110179,6 +111600,22 @@
    "listed": "2026-11-19"
   },
   {
+   "name": "Lakshman Agarwal",
+   "channelId": "UCV5Lr5pueS7pYJ51FypIoJQ",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 436,
+   "releases": 94,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Toony Tunes & Tales",
    "channelId": "UCV6BmP5M_jbKfDoWRBIEPww",
    "score": 10,
@@ -111560,6 +112997,20 @@
    "releases": 15,
    "firstRelease": 2026,
    "listed": "2026-12-03"
+  },
+  {
+   "name": "MIEKELL",
+   "channelId": "UCVZxs9HD-XPSifz1KECuznQ",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 3880,
+   "releases": 11,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Songs of the North",
@@ -113268,6 +114719,21 @@
    "listed": "2026-12-14"
   },
   {
+   "name": "Koplo HD",
+   "channelId": "UCW0ITq9cVX4te5llhR1VObw",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 602,
+   "releases": 66,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Afrikan Hustle",
    "channelId": "UCW0TKM2ZvEGAyU9Osratg7g",
    "score": 12,
@@ -113439,6 +114905,21 @@
    "releases": 13,
    "firstRelease": 2026,
    "listed": "2026-11-27"
+  },
+  {
+   "name": "imar",
+   "channelId": "UCW3zKVCJUa10HGUMVuKkBfQ",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 5580,
+   "releases": 41,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Zion Beatz",
@@ -113696,6 +115177,20 @@
    "listed": "2026-11-19"
   },
   {
+   "name": "DervishBeats",
+   "channelId": "UCW8SS-VGZDEfC4ACjXz6rEQ",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "no_description"
+   ],
+   "subscribers": 90200,
+   "releases": 93,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Sello de Cristo",
    "channelId": "UCW8bH1SGCvs26pQidH3dkWw",
    "score": 7,
@@ -113767,6 +115262,20 @@
    "releases": 22,
    "firstRelease": 2025,
    "listed": "2026-11-29"
+  },
+  {
+   "name": "Gio_nuro",
+   "channelId": "UCW9ZWD1L7kennQDVQVAdPxQ",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 5980,
+   "releases": 21,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "ALAKAN",
@@ -114318,6 +115827,22 @@
    "releases": 44,
    "firstRelease": 2026,
    "listed": "2026-11-19"
+  },
+  {
+   "name": "Pulse Vibes",
+   "channelId": "UCWHmI9_C8BmzonN7wDAJq9A",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 2800,
+   "releases": 48,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "GROOVE SMG",
@@ -115755,6 +117280,21 @@
    "listed": "2026-11-16"
   },
   {
+   "name": "M.A.G",
+   "channelId": "UCWafEQxlHUl6zTQNDukLoiQ",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 1160,
+   "releases": 54,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "NeoTender",
    "channelId": "UCWb6onSpzRjYqL-LaojnwGw",
    "score": 7,
@@ -116353,6 +117893,22 @@
    "listed": "2026-11-18"
   },
   {
+   "name": "Jakariya Hasan Shuvo",
+   "channelId": "UCWppU_D2i2W9OraAkJvMt3Q",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 18300,
+   "releases": 100,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "RoFever",
    "channelId": "UCWq4padQVUexruPHOGKOAdg",
    "score": 9,
@@ -116366,6 +117922,21 @@
    "releases": 58,
    "firstRelease": 2025,
    "listed": "2026-11-26"
+  },
+  {
+   "name": "MC Marlon PH",
+   "channelId": "UCWqQAjaTFm5byq0yhGvwLqg",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 4,
+   "releases": 49,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Al Tayf",
@@ -117229,6 +118800,22 @@
    "listed": "2026-11-17"
   },
   {
+   "name": "SKDBR",
+   "channelId": "UCX2-FCH02lheLUHwr7h2XDA",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 421,
+   "releases": 98,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Distort Replays",
    "channelId": "UCX2Cx01tO7f6kk_1Iqi-hOA",
    "score": 12,
@@ -117641,6 +119228,21 @@
    "releases": 83,
    "firstRelease": 2026,
    "listed": "2026-11-15"
+  },
+  {
+   "name": "Laluna Romansa",
+   "channelId": "UCXBcyRQEXFrrVYHMhijDyAg",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 344,
+   "releases": 41,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "eunyesi",
@@ -121751,6 +123353,22 @@
    "listed": "2026-11-19"
   },
   {
+   "name": "Kalyug Sutra",
+   "channelId": "UCYTW_N7oU0aqfGI5VUC1J6w",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 233,
+   "releases": 100,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Nightroom Vibes",
    "channelId": "UCYTZZKC8glQ2GpZmdFa7K6w",
    "score": 11,
@@ -123178,6 +124796,23 @@
    "releases": 7,
    "firstRelease": 2026,
    "listed": "2026-11-16"
+  },
+  {
+   "name": "Sunny Ray",
+   "channelId": "UCYnmTaH7bRMCOXVaR2rA5ag",
+   "score": 12,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 6200,
+   "releases": 100,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Nightweld",
@@ -124657,6 +126292,20 @@
    "listed": "2026-11-23"
   },
   {
+   "name": "oftentimes",
+   "channelId": "UCZCj_ZeCv8ljQpuKTY7EMcw",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 1750,
+   "releases": 28,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "İsmail Uluçay",
    "channelId": "UCZDBouFjvreb-6f_WXXy5iQ",
    "score": 10,
@@ -126003,6 +127652,22 @@
    "listed": "2026-11-16"
   },
   {
+   "name": "Mael da CN",
+   "channelId": "UCZZ5RBRb9WXYds2sHxWT0vg",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 905,
+   "releases": 100,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Mundo Paralelo Musical",
    "channelId": "UCZZ6sozO--0hzRgnpk_nCbA",
    "score": 10,
@@ -126722,6 +128387,23 @@
    "listed": "2026-11-16"
   },
   {
+   "name": "NAAD AND SOUL",
+   "channelId": "UCZnacB_Ffao_9hagb5JizLQ",
+   "score": 12,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 4870,
+   "releases": 49,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Noxeturne",
    "channelId": "UCZo3tSJ1DRms-_8wonWSUsA",
    "score": 12,
@@ -127175,6 +128857,22 @@
    "releases": 41,
    "firstRelease": 2025,
    "listed": "2026-12-10"
+  },
+  {
+   "name": "Yohaan Sharma",
+   "channelId": "UCZv4zOICznAsOWR1JiVNTLQ",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 8870,
+   "releases": 70,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Isuru Bass Boss 800",
@@ -130149,6 +131847,22 @@
    "listed": "2026-11-18"
   },
   {
+   "name": "Gledson 100% Roots",
+   "channelId": "UC_rBaGasG6WOMZDpFfS67VA",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 17600,
+   "releases": 100,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Backroad Raised",
    "channelId": "UC_rMino-APsAQ5EcqaU-MBw",
    "score": 10,
@@ -132866,6 +134580,20 @@
    "listed": "2026-12-09"
   },
   {
+   "name": "Trend Follow",
+   "channelId": "UCaar3iQ2aZn4YQ0rBYfq3dg",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "no_description"
+   ],
+   "subscribers": 45700,
+   "releases": 37,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "ABHEx",
    "channelId": "UCab0v_n01SaetB7iyKnqAWg",
    "score": 7,
@@ -133040,6 +134768,20 @@
    "releases": 92,
    "firstRelease": 2025,
    "listed": "2026-11-23"
+  },
+  {
+   "name": "Mint Tea Mashups",
+   "channelId": "UCaeA3r3hKq5jnALWZkROFlw",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "no_description"
+   ],
+   "subscribers": 22400,
+   "releases": 28,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "DumiX Music",
@@ -133800,6 +135542,21 @@
    "releases": 8,
    "firstRelease": 2026,
    "listed": "2026-11-18"
+  },
+  {
+   "name": "MJ Digital Music",
+   "channelId": "UCaqBmzsK7guPr1cN5kla9zQ",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 25,
+   "releases": 19,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Clea62",
@@ -134870,6 +136627,21 @@
    "listed": "2026-12-11"
   },
   {
+   "name": "Nayom",
+   "channelId": "UCbCjIVvmDylSfpuDaLDg6PQ",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans"
+   ],
+   "subscribers": 3070,
+   "releases": 100,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "La Gringa Produtora",
    "channelId": "UCbDBvO2PNZZxmwHPkl4IMdQ",
    "score": 7,
@@ -135647,6 +137419,21 @@
    "listed": "2026-11-16"
   },
   {
+   "name": "DJ MARTINS 061",
+   "channelId": "UCbQG8gQ1Spx-L7w422k_Sxw",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 212,
+   "releases": 49,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "DJ KR1S",
    "channelId": "UCbQOT5DdkKsGqZHmazmgRPw",
    "score": 9,
@@ -136076,6 +137863,22 @@
    "releases": 74,
    "firstRelease": 2026,
    "listed": "2026-11-19"
+  },
+  {
+   "name": "KING MONG",
+   "channelId": "UCbZeK1VVCVQBTLr7QJJEonA",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 7780,
+   "releases": 59,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "أيمن الجزار",
@@ -136720,6 +138523,22 @@
    "releases": 38,
    "firstRelease": 2026,
    "listed": "2026-12-03"
+  },
+  {
+   "name": "MJ Jayant",
+   "channelId": "UCbi8nVR9eUD4j4DqVBM5fTw",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 411,
+   "releases": 66,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "ZAZNOBA",
@@ -138329,6 +140148,21 @@
    "listed": "2026-11-18"
   },
   {
+   "name": "Dwi Fajar Susilo",
+   "channelId": "UCc5UeXyGnBG0ACpVZ8BxYFw",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 3100,
+   "releases": 43,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "flowpli",
    "channelId": "UCc5n1AbqVcq3pY-9PfXL_PA",
    "score": 7,
@@ -138461,6 +140295,22 @@
    "releases": 52,
    "firstRelease": 2026,
    "listed": "2026-11-27"
+  },
+  {
+   "name": "Camuna Music",
+   "channelId": "UCc8rGtApmOXRJUQJiC_v1lw",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 306,
+   "releases": 113,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Cankan Black",
@@ -140243,6 +142093,20 @@
    "listed": "2026-11-16"
   },
   {
+   "name": "EDM Mix",
+   "channelId": "UCchLdAdEUhdKSLi-V9bgIvw",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 82,
+   "releases": 6,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Ewelina Kania",
    "channelId": "UCchOmmFsfWD7gbyZXcSr8gQ",
    "score": 12,
@@ -140771,6 +142635,21 @@
    "listed": "2026-12-07"
   },
   {
+   "name": "PinnOKio",
+   "channelId": "UCcqUMXEuD2JNbugxlw1F4lQ",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 587,
+   "releases": 35,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Ruthless Romance",
    "channelId": "UCcqfcaiT1GK2xZGcoT2KfYQ",
    "score": 7,
@@ -141163,6 +143042,21 @@
    "listed": "2026-12-15"
   },
   {
+   "name": "ARTVIEW MUSIC",
+   "channelId": "UCcz0tKo3nkc_Pw-CzBCnzRw",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 6100,
+   "releases": 49,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Low 4i20",
    "channelId": "UCcz4tyGXI1xqOHla8ZOH6LA",
    "score": 7,
@@ -141454,6 +143348,22 @@
    "releases": 67,
    "firstRelease": 2024,
    "listed": "2026-12-04"
+  },
+  {
+   "name": "Pranjal",
+   "channelId": "UCd2m_XRolb-t0Ylv0XVuqVQ",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 19,
+   "releases": 100,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "ANDA LUZA",
@@ -145818,6 +147728,20 @@
    "listed": "2026-11-15"
   },
   {
+   "name": "Prankur Music",
+   "channelId": "UCeN2DCkj4z67llIY7VnQ41w",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output"
+   ],
+   "subscribers": 21300,
+   "releases": 100,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Holy Groove Music",
    "channelId": "UCeNKlIe3sOSAfEpuQjARXYQ",
    "score": 7,
@@ -146666,6 +148590,22 @@
    "listed": "2026-11-14"
   },
   {
+   "name": "SrKazu",
+   "channelId": "UCeaYg4eABFmZpFVJ32yMNPA",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 7770,
+   "releases": 100,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "G3XOVENOM84",
    "channelId": "UCeataunfQYfJe4gua3HWgTQ",
    "score": 12,
@@ -147337,6 +149277,21 @@
    "listed": "2026-11-15"
   },
   {
+   "name": "Juang Project",
+   "channelId": "UCemx4lZb85EVNFnfq_S6iyA",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 192,
+   "releases": 45,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Wiedźma - Córka Ziemi",
    "channelId": "UCeod2H8jFkL4QNhZRWwkwrA",
    "score": 12,
@@ -147352,6 +149307,21 @@
    "releases": 59,
    "firstRelease": 2026,
    "listed": "2026-12-03"
+  },
+  {
+   "name": "vilão no beat",
+   "channelId": "UCep0FSjwgX0TUSQkiZ6XQlA",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 1590,
+   "releases": 38,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "MAX AYVØRA",
@@ -151267,6 +153237,20 @@
    "listed": "2026-12-03"
   },
   {
+   "name": "Anil Jeengar",
+   "channelId": "UCfvRG8eCr9kiKLozh7E2wfg",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output"
+   ],
+   "subscribers": 55000,
+   "releases": 102,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Drop Impact BEATZ",
    "channelId": "UCfvSF5bAGSGqUpAJZ9Jjl1w",
    "score": 11,
@@ -152438,6 +154422,20 @@
    "releases": 34,
    "firstRelease": 2024,
    "listed": "2026-11-21"
+  },
+  {
+   "name": "Nocturnova",
+   "channelId": "UCgHbBItaZt_HtJyBAAOt3Rw",
+   "score": 8,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans"
+   ],
+   "subscribers": 1420,
+   "releases": 47,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "R3phase",
@@ -154106,6 +156104,22 @@
    "listed": "2026-11-18"
   },
   {
+   "name": "Eo Teteuzinho",
+   "channelId": "UCgi9pMTSN2rimTE8rkmjmlg",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 12100,
+   "releases": 100,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Naevi Rose",
    "channelId": "UCgiJYiIiwpSw6deGGrhiKww",
    "score": 7,
@@ -154728,6 +156742,21 @@
    "releases": 61,
    "firstRelease": 2025,
    "listed": "2026-11-22"
+  },
+  {
+   "name": "Arthurzinho Batedeira",
+   "channelId": "UCgtrKtjrWin7JJebhhsD1NA",
+   "score": 8,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "no_description"
+   ],
+   "subscribers": 27900,
+   "releases": 100,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Tamaiti Vaitele",
@@ -156348,6 +158377,22 @@
    "listed": "2026-11-24"
   },
   {
+   "name": "Itamar Mc",
+   "channelId": "UChQ97h9Rj95u3dCSc8gNmGQ",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 11700,
+   "releases": 101,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "DreadHead Loyal",
    "channelId": "UChQIuYKZXlWewbfOVfmSNDQ",
    "score": 11,
@@ -157365,6 +159410,20 @@
    "listed": "2026-11-29"
   },
   {
+   "name": "Fedailer",
+   "channelId": "UChjFRl42vNJq8f_dywTGuUA",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 178,
+   "releases": 8,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "wobble",
    "channelId": "UChjTql3miDtxRDeuuiZK3UA",
    "score": 7,
@@ -157713,6 +159772,22 @@
    "releases": 33,
    "firstRelease": 2025,
    "listed": "2026-12-10"
+  },
+  {
+   "name": "ALive OG",
+   "channelId": "UChqKk6COYvdt6WEQnJ-uV9Q",
+   "score": 11,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "ai_neighborhood"
+   ],
+   "subscribers": 8150,
+   "releases": 100,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "KEYHOLE",
@@ -158242,6 +160317,20 @@
    "releases": 31,
    "firstRelease": 2026,
    "listed": "2026-12-14"
+  },
+  {
+   "name": "Al-Mutawāri",
+   "channelId": "UCi06hcXnVHcy7zP8VfKn47g",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "no_description"
+   ],
+   "subscribers": 22900,
+   "releases": 38,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "W.East",
@@ -160281,6 +162370,20 @@
    "listed": "2026-11-17"
   },
   {
+   "name": "Chiquitin mt",
+   "channelId": "UCiZxsmvLTMpwgUnZ9zvfK2Q",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 347,
+   "releases": 27,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "AYA MUSIC",
    "channelId": "UCi_Ja0SJU3ILVSbJNSZDpUg",
    "score": 10,
@@ -160919,6 +163022,21 @@
    "releases": 15,
    "firstRelease": 2026,
    "listed": "2026-11-23"
+  },
+  {
+   "name": "احمد خيري",
+   "channelId": "UCiig2lFk_hzkvrZT-tqxiJw",
+   "score": 8,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "no_description"
+   ],
+   "subscribers": 53600,
+   "releases": 100,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "NAMO",
@@ -162828,6 +164946,21 @@
    "releases": 119,
    "firstRelease": 2025,
    "listed": "2026-11-19"
+  },
+  {
+   "name": "The Temporal Orchestra",
+   "channelId": "UCjBSiSowZtVEZ7R3lLnyyxQ",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 1210,
+   "releases": 71,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "J's Solace",
@@ -165652,6 +167785,20 @@
    "listed": "2026-12-13"
   },
   {
+   "name": "Kelvin Lot",
+   "channelId": "UCjz8QwK5szaw_4eZqBa5qWA",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 291,
+   "releases": 8,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Bhojpuriya Masala Prasent",
    "channelId": "UCjznMKSB1nkmlWFinMMq24Q",
    "score": 7,
@@ -165845,6 +167992,22 @@
    "releases": 57,
    "firstRelease": 2025,
    "listed": "2026-11-14"
+  },
+  {
+   "name": "汪孟涌",
+   "channelId": "UCk20wFVA8mb80wIYvTIzKLg",
+   "score": 11,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 100,
+   "releases": 26,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Estylus L3",
@@ -169698,6 +171861,22 @@
    "listed": "2026-11-16"
   },
   {
+   "name": "Faze Deep",
+   "channelId": "UClCNvpK6o6EEZ9fS7D6_QAg",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 2460,
+   "releases": 100,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "The Bearded Cole",
    "channelId": "UClD7HsY1GcVO6yiOzb53u8w",
    "score": 11,
@@ -170713,6 +172892,21 @@
    "listed": "2026-11-29"
   },
   {
+   "name": "KING MONK",
+   "channelId": "UClWP6LMnSJe1eE6MLknMH1Q",
+   "score": 8,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "no_description"
+   ],
+   "subscribers": 41000,
+   "releases": 101,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Mr. Italia",
    "channelId": "UClWzNoXGDVAmbWzH3HeoyTQ",
    "score": 9,
@@ -171048,6 +173242,20 @@
    "listed": "2026-11-16"
   },
   {
+   "name": "БАСАР",
+   "channelId": "UClf8vTBeBQdjb0xlZhz3vlQ",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 365,
+   "releases": 12,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Der_Song_Schrauber",
    "channelId": "UClfZoX-RtQ7EgamXZkx8kNw",
    "score": 7,
@@ -171291,6 +173499,21 @@
    "releases": 110,
    "firstRelease": 2025,
    "listed": "2026-11-16"
+  },
+  {
+   "name": "Breaking Rust",
+   "channelId": "UCllOnLO6FOD4Hn4IaiYn8MA",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 68,
+   "releases": 30,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "DÁMASO",
@@ -173810,6 +176033,21 @@
    "listed": "2026-11-14"
   },
   {
+   "name": "Jefinho Bobinho",
+   "channelId": "UCmR0mVj_1qAttmRSFU6Xm9w",
+   "score": 8,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "no_description"
+   ],
+   "subscribers": 33400,
+   "releases": 100,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "R/V",
    "channelId": "UCmR1g5mzLZmdLtslDpxzPUg",
    "score": 9,
@@ -174097,6 +176335,21 @@
    "releases": 10,
    "firstRelease": 2026,
    "listed": "2026-11-26"
+  },
+  {
+   "name": "Nvexx",
+   "channelId": "UCmXVNyEuUlb0MOyzVLNjo4w",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 2870,
+   "releases": 36,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Lens Sky",
@@ -174597,6 +176850,20 @@
    "releases": 111,
    "firstRelease": 2025,
    "listed": "2026-11-27"
+  },
+  {
+   "name": "Shafik Shaha, Neha Pawar",
+   "channelId": "UCmenT8Hviya3nQyeBuPQSaQ",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 2790,
+   "releases": 7,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Riverwyn Ridge",
@@ -175549,6 +177816,22 @@
    "listed": "2026-12-09"
   },
   {
+   "name": "SoftVibe Ai Studio",
+   "channelId": "UCmvlpl8rUN1OyfmQIrCAZEA",
+   "score": 11,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 2480,
+   "releases": 24,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Baby Lullabies and Bedtime Stories",
    "channelId": "UCmwAq3XR_3fUhpmz3RLni0Q",
    "score": 9,
@@ -175990,6 +178273,22 @@
    "releases": 20,
    "firstRelease": 2025,
    "listed": "2026-11-23"
+  },
+  {
+   "name": "Eoo Kafu",
+   "channelId": "UCn0AAYdjFTiIat4rX2UYOCQ",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 10800,
+   "releases": 100,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "eskicover",
@@ -177468,6 +179767,22 @@
    "listed": "2026-12-12"
   },
   {
+   "name": "ALENIA",
+   "channelId": "UCnPqXs5vwPYToVzuIjhvU7Q",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 3960,
+   "releases": 51,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Rafalini",
    "channelId": "UCnPvvOiSpkcv7YisZv26b4w",
    "score": 12,
@@ -178092,6 +180407,21 @@
    "listed": "2026-12-09"
   },
   {
+   "name": "Celestial Voices",
+   "channelId": "UCnZKZoHRTAczIgZBgch_rhQ",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans"
+   ],
+   "subscribers": 2940,
+   "releases": 99,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Riora",
    "channelId": "UCnZO-MmCSLBbsTwWSxr-_pA",
    "score": 10,
@@ -178638,6 +180968,23 @@
    "releases": 31,
    "firstRelease": 2025,
    "listed": "2026-11-21"
+  },
+  {
+   "name": "Tapas Patel",
+   "channelId": "UCnjVlbK8P4InRgAwYpxu_uw",
+   "score": 12,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 315,
+   "releases": 100,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Ellaivv",
@@ -180256,6 +182603,20 @@
    "listed": "2026-11-21"
   },
   {
+   "name": "H Ahmed",
+   "channelId": "UCo5p28dyPIhn8yQNQI-LP_A",
+   "score": 8,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans"
+   ],
+   "subscribers": 19800,
+   "releases": 72,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "ÉTHER DARK MOTIVATION",
    "channelId": "UCo63BG44G05izuFXZvCOP9w",
    "score": 7,
@@ -180357,6 +182718,21 @@
    "releases": 26,
    "firstRelease": 2026,
    "listed": "2026-12-16"
+  },
+  {
+   "name": "AAFRIN KHAN",
+   "channelId": "UCo7ImAWtOanKUclrY6cD-aw",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 64800,
+   "releases": 30,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Hakan kurt",
@@ -181202,6 +183578,20 @@
    "listed": "2026-11-18"
   },
   {
+   "name": "Ayra Ck",
+   "channelId": "UCoPsfroVbcaBzWn8BaybJFg",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 121,
+   "releases": 5,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Cosmyra",
    "channelId": "UCoPwStzVT5yYMQXFYh6eCxw",
    "score": 9,
@@ -181506,6 +183896,20 @@
    "releases": 49,
    "firstRelease": 2026,
    "listed": "2026-11-30"
+  },
+  {
+   "name": "Rani Auliza",
+   "channelId": "UCoVvRTs-9zOtRpb3fr07LYw",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 2180,
+   "releases": 30,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Luma Chudis Music",
@@ -183737,6 +186141,21 @@
    "listed": "2026-11-21"
   },
   {
+   "name": "Noshee",
+   "channelId": "UCp8rPoY0ypcPH63BwqmT27g",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 5160,
+   "releases": 80,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "iBUVON",
    "channelId": "UCp986kGJcTEMBVqIr-oF19A",
    "score": 11,
@@ -185511,6 +187930,21 @@
    "listed": "2026-11-15"
   },
   {
+   "name": "Barja Lukita",
+   "channelId": "UCpbyzRGZO4Y-IVDw-IRoLpg",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 1120,
+   "releases": 23,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Anatolian Rust",
    "channelId": "UCpcElYpQhVYHzjpaGxT1ISQ",
    "score": 12,
@@ -186619,6 +189053,22 @@
    "listed": "2026-11-14"
   },
   {
+   "name": "in my space",
+   "channelId": "UCpvrDUDDoCVPREvqMA0EGbQ",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 848,
+   "releases": 98,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Delya Pe",
    "channelId": "UCpwD0bHK4BRBY8S0FwiYeaw",
    "score": 7,
@@ -186743,6 +189193,21 @@
    "releases": 102,
    "firstRelease": 2025,
    "listed": "2026-12-09"
+  },
+  {
+   "name": "AriaPlus Music",
+   "channelId": "UCpyrQFN7TI5aA7IX8uaDKFQ",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 19600,
+   "releases": 65,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Askın Zeyrek",
@@ -187206,6 +189671,21 @@
    "releases": 73,
    "firstRelease": 2025,
    "listed": "2026-12-05"
+  },
+  {
+   "name": "Lekinho no Beat",
+   "channelId": "UCq4j-wO_sfJn11OIuWphsIA",
+   "score": 8,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "no_description"
+   ],
+   "subscribers": 26400,
+   "releases": 100,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Catielle",
@@ -190335,6 +192815,22 @@
    "listed": "2026-12-10"
   },
   {
+   "name": "Mr Phugez",
+   "channelId": "UCqvWvkOWULaVkQJTCTajksA",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 3960,
+   "releases": 100,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "PIRMAN",
    "channelId": "UCqvxXGFEr50e4CvjjRHOlGw",
    "score": 9,
@@ -190873,6 +193369,23 @@
    "listed": "2026-12-06"
   },
   {
+   "name": "Henrique no Beat",
+   "channelId": "UCr2bsSxkql-T-iw-i7MTk_g",
+   "score": 12,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 9860,
+   "releases": 100,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "SMRLNK",
    "channelId": "UCr2mkjeWfkiy14sLvG23vaw",
    "score": 9,
@@ -190964,6 +193477,21 @@
    "releases": 100,
    "firstRelease": 2026,
    "listed": "2026-12-10"
+  },
+  {
+   "name": "cemetary friends",
+   "channelId": "UCr43PwulHDpDAset2blHvFw",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 242,
+   "releases": 25,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Alleviate Beats",
@@ -192021,6 +194549,22 @@
    "listed": "2026-12-06"
   },
   {
+   "name": "Healvix",
+   "channelId": "UCrKwxptwEPlZlhcaY7nY67g",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 241,
+   "releases": 82,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "La voz del norte",
    "channelId": "UCrL6kflrahQm2qN8pYIYHAg",
    "score": 11,
@@ -192051,6 +194595,20 @@
    "releases": 37,
    "firstRelease": 2026,
    "listed": "2026-11-16"
+  },
+  {
+   "name": "FtMr. Vin",
+   "channelId": "UCrMDeVWsyyJzetnH8fIXnLA",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 33,
+   "releases": 7,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "PANOYANBEATS",
@@ -192579,6 +195137,20 @@
    "listed": "2026-12-15"
   },
   {
+   "name": "zardy",
+   "channelId": "UCrVXqVE9W_lV25kqi1LeIqg",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "no_description"
+   ],
+   "subscribers": 3980,
+   "releases": 18,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Velora Beats",
    "channelId": "UCrVXvtAVnhycysTdqSr8jPw",
    "score": 10,
@@ -192880,6 +195452,22 @@
    "listed": "2026-11-16"
   },
   {
+   "name": "Be Panah",
+   "channelId": "UCrb-Ml2VSanpf1jHR7dzYbA",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 862,
+   "releases": 79,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Noctarine",
    "channelId": "UCrb2m0Aa7dEkwxXSLsF5qPA",
    "score": 9,
@@ -193151,6 +195739,21 @@
    "releases": 21,
    "firstRelease": 2026,
    "listed": "2026-11-15"
+  },
+  {
+   "name": "Sapta Andika",
+   "channelId": "UCrgNZjlE2gAI5M6xUaiA36w",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 1910,
+   "releases": 62,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "JimmyBaer",
@@ -195358,6 +197961,21 @@
    "listed": "2026-12-10"
   },
   {
+   "name": "Reverié",
+   "channelId": "UCsGs5IJTXyIQbwzYHxPNgww",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 85,
+   "releases": 37,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Lawrencze®",
    "channelId": "UCsHAJ5PfFle4VbJ27zTD8iw",
    "score": 7,
@@ -197055,6 +199673,20 @@
    "listed": "2026-11-19"
   },
   {
+   "name": "nœm.",
+   "channelId": "UCsi2Ze-1CPus-SkM5AtgOBg",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 193,
+   "releases": 21,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Dj Shaolin Temple",
    "channelId": "UCsiHeUrJ86viMxlOx84KWLw",
    "score": 10,
@@ -197157,6 +199789,23 @@
    "releases": 52,
    "firstRelease": 2025,
    "listed": "2026-11-20"
+  },
+  {
+   "name": "pablo lamoroso",
+   "channelId": "UCsjhiEXin17Dj7ZsB3nUtrw",
+   "score": 12,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 996,
+   "releases": 200,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Outlaw South",
@@ -197768,6 +200417,22 @@
    "releases": 75,
    "firstRelease": 2026,
    "listed": "2026-11-21"
+  },
+  {
+   "name": "MC Mary Maii",
+   "channelId": "UCsu-a4i6ZHl2W6arar62rDA",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 1830,
+   "releases": 100,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "DJ VEYA",
@@ -200748,6 +203413,22 @@
    "listed": "2026-11-30"
   },
   {
+   "name": "Trypapa",
+   "channelId": "UCtui5cOAdewnXWmDo0LGrwQ",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 399,
+   "releases": 100,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "高嘉颜",
    "channelId": "UCtujaHW-t84jfkQmAkjfupQ",
    "score": 11,
@@ -201123,6 +203804,22 @@
    "releases": 100,
    "firstRelease": 2025,
    "listed": "2026-11-17"
+  },
+  {
+   "name": "Sachin Saini",
+   "channelId": "UCu1Vdgvan5TuY6kZceoYvDg",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 648,
+   "releases": 63,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "TL10",
@@ -203728,6 +206425,21 @@
    "listed": "2026-11-30"
   },
   {
+   "name": "Luzia Barbosa",
+   "channelId": "UCuiiMtPOdARct_US31GCNUg",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 46,
+   "releases": 37,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Sumpi",
    "channelId": "UCuk40VCXD8gQs3aqbNIBXnA",
    "score": 7,
@@ -204146,6 +206858,22 @@
    "releases": 33,
    "firstRelease": 2026,
    "listed": "2026-11-17"
+  },
+  {
+   "name": "N.R Song",
+   "channelId": "UCuqlrFp31gSmJ--ftQ1Y8xA",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 16600,
+   "releases": 100,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Elwoenam",
@@ -204744,6 +207472,21 @@
    "releases": 20,
    "firstRelease": 2026,
    "listed": "2026-11-24"
+  },
+  {
+   "name": "Stone boy music",
+   "channelId": "UCv003xTythoKBlKkWi3Gv6Q",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 9650,
+   "releases": 23,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Thee Wrecking Crew",
@@ -206357,6 +209100,20 @@
    "releases": 100,
    "firstRelease": 2025,
    "listed": "2026-11-16"
+  },
+  {
+   "name": "Anna Van Dekker",
+   "channelId": "UCvSd5PCdqjgiZAn9Z9VmH_w",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 249,
+   "releases": 5,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "MimiMeow",
@@ -209242,6 +211999,22 @@
    "listed": "2026-11-16"
   },
   {
+   "name": "Broken Word",
+   "channelId": "UCwMcO9jjp_KCWuIZer78UFw",
+   "score": 11,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 586,
+   "releases": 21,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "DJ GEPREK",
    "channelId": "UCwMftEN3mzr3dbCdTCZnsGA",
    "score": 7,
@@ -209437,6 +212210,21 @@
    "releases": 21,
    "firstRelease": 2025,
    "listed": "2026-12-11"
+  },
+  {
+   "name": "Weightlessness",
+   "channelId": "UCwOiZeaYHDvtissjuN2JcQQ",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans"
+   ],
+   "subscribers": 10900,
+   "releases": 100,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "蓝元沈",
@@ -210519,6 +213307,22 @@
    "releases": 24,
    "firstRelease": 2025,
    "listed": "2026-11-17"
+  },
+  {
+   "name": "Duck no Beat",
+   "channelId": "UCwlgd8G2hamHyVOhgDwlpGQ",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 463,
+   "releases": 83,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "SAVIL",
@@ -212791,6 +215595,22 @@
    "listed": "2026-12-09"
   },
   {
+   "name": "Lian.hns",
+   "channelId": "UCxOzxhGQ_KQ7MzuSocebOzg",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 672,
+   "releases": 61,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "ONE1",
    "channelId": "UCxPJlgXSzG5kJRVaHCLXGYA",
    "score": 11,
@@ -212805,6 +215625,22 @@
    "releases": 46,
    "firstRelease": 2026,
    "listed": "2026-11-20"
+  },
+  {
+   "name": "OstapAI",
+   "channelId": "UCxPmX5A4OgBCjB_cfn7heuQ",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 14100,
+   "releases": 102,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Matei Ioan",
@@ -213339,6 +216175,21 @@
    "listed": "2026-12-16"
   },
   {
+   "name": "Adityaa Singhaa",
+   "channelId": "UCxZ_EBkvslCVvqUqHH1LPJQ",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 3470,
+   "releases": 59,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "NotFvzion",
    "channelId": "UCxZcAtbblg5gv_w4xAktnZQ",
    "score": 11,
@@ -213383,6 +216234,23 @@
    "releases": 37,
    "firstRelease": 2026,
    "listed": "2026-12-11"
+  },
+  {
+   "name": "AK Swain",
+   "channelId": "UCx_H1jHoPno5JZbq0smmqXw",
+   "score": 12,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 2530,
+   "releases": 107,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Пой со мной",
@@ -213821,6 +216689,22 @@
    "releases": 46,
    "firstRelease": 2026,
    "listed": "2026-11-15"
+  },
+  {
+   "name": "TOXiKK",
+   "channelId": "UCxkW0TLCsGJPkEJbPFm6Evw",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 133,
+   "releases": 55,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Pradawne Dźwięki",
@@ -214327,6 +217211,22 @@
    "releases": 27,
    "firstRelease": 2025,
    "listed": "2026-12-03"
+  },
+  {
+   "name": "Laily Suci",
+   "channelId": "UCxuq0Td5f0I5vo_2W6wdRNg",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 7970,
+   "releases": 100,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "Naija Gospel Worship",
@@ -216469,6 +219369,23 @@
    "listed": "2026-12-07"
   },
   {
+   "name": "Harry Kumar",
+   "channelId": "UCyZpAC3c9Dkkeck11ytVhvA",
+   "score": 12,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description",
+    "ai_neighborhood"
+   ],
+   "subscribers": 4940,
+   "releases": 100,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Сибирские",
    "channelId": "UCyZurbDD7OoIZfwa8_3QAXw",
    "score": 7,
@@ -216607,6 +219524,21 @@
    "releases": 106,
    "firstRelease": 2026,
    "listed": "2026-11-24"
+  },
+  {
+   "name": "Os Cem Noção",
+   "channelId": "UCybgdxs0lyqQ-xwd_Dbk1_Q",
+   "score": 9,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 2420,
+   "releases": 52,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
   },
   {
    "name": "MacKay",
@@ -219287,6 +222219,20 @@
    "listed": "2026-11-19"
   },
   {
+   "name": "redize",
+   "channelId": "UCzNUpheOb3-Stc2h50VH4HA",
+   "score": 7,
+   "signals": [
+    "all_recent",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 1530,
+   "releases": 27,
+   "firstRelease": 2025,
+   "listed": "2026-12-17"
+  },
+  {
    "name": "Musiclove",
    "channelId": "UCzO2NRdIPtO3jyjc-PMLkjA",
    "score": 12,
@@ -219465,6 +222411,21 @@
    "releases": 11,
    "firstRelease": 2026,
    "listed": "2026-11-15"
+  },
+  {
+   "name": "DJ Mok Nawasekaka Studio",
+   "channelId": "UCzRb_Vr6VVPPhNLykl_nkvA",
+   "score": 12,
+   "signals": [
+    "disclosed",
+    "all_recent",
+    "fast_output",
+    "many_releases_few_fans"
+   ],
+   "subscribers": 2580,
+   "releases": 20,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Frozen Siren",
@@ -220175,6 +223136,22 @@
    "releases": 6,
    "firstRelease": 2025,
    "listed": "2026-11-17"
+  },
+  {
+   "name": "MYCF",
+   "channelId": "UCzeEcjtpHNYv0zKH_OzN2Gw",
+   "score": 10,
+   "signals": [
+    "all_recent",
+    "fast_output",
+    "very_fast_output",
+    "many_releases_few_fans",
+    "no_description"
+   ],
+   "subscribers": 19300,
+   "releases": 100,
+   "firstRelease": 2026,
+   "listed": "2026-12-17"
   },
   {
    "name": "Shan Tian",
